@@ -1,0 +1,34 @@
+{
+  "name": "fircrew",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "sim:basic": "node simulations/basic.mjs",
+    "sim:medium": "node simulations/medium.mjs",
+    "sim:hard": "node simulations/hard.mjs",
+    "sim:comprehensive": "node simulations/comprehensive.mjs",
+    "sim:all": "node simulations/basic.mjs && node simulations/medium.mjs && node simulations/hard.mjs && node simulations/comprehensive.mjs"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.49.4",
+    "date-fns": "^4.1.0",
+    "date-fns-tz": "^3.2.0",
+    "lucide-react": "^0.469.0",
+    "html2canvas": "^1.4.1",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "react-router-dom": "^7.1.0",
+    "recharts": "^2.15.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.0.0",
+    "@vitejs/plugin-react": "^4.3.0",
+    "tailwindcss": "^4.0.0",
+    "vite": "^6.0.0",
+    "vite-plugin-pwa": "^0.21.1"
+  }
+}
